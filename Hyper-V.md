@@ -47,4 +47,4 @@
 
 где VM_NAT - имя нашего виртуального коммутатора, которое можно задать произвольно.
 
-![](https://drive.google.com/file/d/1FLw4s3U4CettYAvAZHlahzqV2B8imZsF/view?usp=sharing)
+![](https://raw.githubusercontent.com/CaWeb007/bitirix/master/1.png)
